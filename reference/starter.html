@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<!--
+  PREMIUM LANDING — STARTER
+  =========================
+  Skeleton with every required section in order. Placeholder copy is marked
+  <<REPLACE: ... >>. Replace before shipping.
+
+  Order: NAV → HERO → CALENDAR → STATS → MECHANISM → CASES → GUARANTEE →
+         FAQ → FINAL CTA → FOOTER → STICKY MOBILE CTA
+-->
+<html lang="<<REPLACE: es|en>>">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="<<REPLACE: 1-sentence promise + audience>>">
+<meta name="theme-color" content="#0a0a0a">
+<title><<REPLACE: Brand>> — <<REPLACE: Outcome>></title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://assets.calendly.com" crossorigin>
+<link rel="dns-prefetch" href="https://calendly.com">
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============================ NAV ============================ -->
+<nav>
+  <div class="logo"><<REPLACE: Brand>></div>
+</nav>
+
+<!-- ============================ HERO ============================ -->
+<section class="hero">
+  <div class="hero-tag fade-up">
+    <em><<REPLACE: For [audience]>></em>
+  </div>
+
+  <h1 class="hero-h fade-up">
+    <<REPLACE: Plain words>> <em><<REPLACE: italic-accent: the persuasive 1-3 words>></em><br>
+    <span style="white-space:nowrap"><<REPLACE: that reaches>> <em><<REPLACE: measurable outcome e.g. $5K/mo>></em></span>
+  </h1>
+
+  <p class="hero-sub fade-up">
+    <<REPLACE: 1-line objection killer e.g. "Without working 8 hours, without prospecting, without posting videos.">>
+  </p>
+
+  <div class="cta-block fade-up">
+    <a href="#agenda" class="btn" data-cta data-cta-pos="hero">
+      <<REPLACE: CTA verb phrase →>>
+    </a>
+    <div class="urgency">
+      <div class="urgency-dot"></div>
+      <<REPLACE: credible scarcity e.g. "Only 7 calls per week">>
+    </div>
+    <div class="hero-guarantee">
+      <<REPLACE: low-friction reminder + guarantee refresh>>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="div-line"></div><div class="div-dot"></div><div class="div-line"></div></div>
+
+<!-- ============================ CALENDAR / PRIMARY ACTION ============================ -->
+<section class="cal-section" id="agenda">
+  <div class="cal-eyebrow fade-up">
+    <span class="cal-eyebrow-dot"></span> <<REPLACE: "Pick your time · 30 min · no commitment">>
+  </div>
+  <div class="cal-frame" id="cal-wrap">
+    <div id="cal-placeholder" onclick="loadCal()">
+      <div class="cal-ph-icon">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="white" aria-hidden="true"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/></svg>
+      </div>
+      <div class="cal-ph-label"><<REPLACE: "Loading calendar…">></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="div-line"></div><div class="div-dot"></div><div class="div-line"></div></div>
+
+<!-- ============================ STATS ============================ -->
+<div class="stats">
+  <div class="stats-inner">
+    <div class="stats-nums">
+      <div class="stat-item fade-up">
+        <div class="stat-num" data-target="<<REPLACE: N1>>">0</div>
+        <div class="stat-label"><<REPLACE: label 1>></div>
+      </div>
+      <div class="stat-item fade-up">
+        <div class="stat-num" data-target="<<REPLACE: N2>>" data-prefix="+">0</div>
+        <div class="stat-label"><<REPLACE: label 2>></div>
+      </div>
+    </div>
+    <div class="stats-sub fade-up"><<REPLACE: source / framing line ↓>></div>
+  </div>
+</div>
+
+<!-- ============================ MECHANISM ============================ -->
+<section class="mechanism">
+  <div class="sec-eyebrow fade-up"><<REPLACE: "How it works">></div>
+  <h2 class="sec-h fade-up"><<REPLACE: "The system in 3 steps">></h2>
+  <p class="sec-sub fade-up"><<REPLACE: 1-line framing>></p>
+
+  <div class="mech-grid">
+    <div class="mech-step fade-up">
+      <div class="mech-num">01</div>
+      <div class="mech-name"><<REPLACE: Step 1 name e.g. Offer>></div>
+      <div class="mech-body"><<REPLACE: 1-2 sentences. Include a concrete outcome in <strong>$X+ per Y</strong>.>></div>
+    </div>
+    <div class="mech-step fade-up">
+      <div class="mech-num">02</div>
+      <div class="mech-name"><<REPLACE: Step 2 name e.g. Acquisition>></div>
+      <div class="mech-body"><<REPLACE: 1-2 sentences with mechanism specifics in <strong>bold</strong>.>></div>
+    </div>
+    <div class="mech-step fade-up">
+      <div class="mech-num">03</div>
+      <div class="mech-name"><<REPLACE: Step 3 name e.g. Sales>></div>
+      <div class="mech-body"><<REPLACE: 1-2 sentences with the close outcome in <strong>$X tickets</strong>.>></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="div-line"></div><div class="div-dot"></div><div class="div-line"></div></div>
+
+<!-- ============================ SOCIAL PROOF / CASES ============================ -->
+<!-- Duplicate <div class="case-row"> per case. Add .flip on alternates to switch sides. -->
+<section class="casos">
+
+  <div class="case-row reveal">
+    <div class="case-media">
+      <!-- For YouTube: replace VIDEO_ID. Thumbnail loads, click triggers iframe. -->
+      <div class="yt-lazy" data-src="https://www.youtube-nocookie.com/embed/<<REPLACE: VIDEO_ID>>?rel=0&modestbranding=1&autoplay=1" onclick="playYT(this)">
+        <img src="https://i.ytimg.com/vi/<<REPLACE: VIDEO_ID>>/maxresdefault.jpg" alt="<<REPLACE: name>>" loading="lazy" decoding="async" class="case-thumb-img">
+        <div class="case-play case-play-yt">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="white" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        </div>
+      </div>
+    </div>
+    <div class="case-body">
+      <div class="case-result"><<REPLACE: $ or % outcome>></div>
+      <div class="case-who"><<REPLACE: Name · Role>></div>
+      <div class="case-div"></div>
+      <div class="case-text"><<REPLACE: Where they were. Then what we built. Then <strong>where they ended.</strong>>></div>
+      <div class="case-quote"><<REPLACE: 1-line pull quote>></div>
+    </div>
+  </div>
+
+  <!-- More cases — add .flip class to alternate -->
+  <!--
+  <div class="case-row flip reveal">
+    …same structure…
+  </div>
+  -->
+
+</section>
+
+<div class="divider"><div class="div-line"></div><div class="div-dot"></div><div class="div-line"></div></div>
+
+<!-- ============================ GUARANTEE BLOCK + MID CTA ============================ -->
+<section class="guarantee">
+  <div class="guarantee-card fade-up">
+    <div class="guarantee-seal" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+    </div>
+    <div class="guarantee-eyebrow"><<REPLACE: "Total risk reversal">></div>
+    <h2 class="guarantee-title"><<REPLACE: "Guarantee of">> <em><<REPLACE: "100% refund">></em> <<REPLACE: "by contract">></h2>
+    <p class="guarantee-body">
+      <<REPLACE: 1-2 sentences making the risk reversal explicit. "If you implement … and don't get …, we refund. By contract. No fine print.">>
+    </p>
+    <div class="cta-block">
+      <a href="#agenda" class="btn" data-cta data-cta-pos="mid">
+        <<REPLACE: CTA verb phrase →>>
+      </a>
+      <div class="urgency">
+        <div class="urgency-dot"></div>
+        <<REPLACE: credible scarcity>>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="div-line"></div><div class="div-dot"></div><div class="div-line"></div></div>
+
+<!-- ============================ FAQ ============================ -->
+<!-- Order from highest objection (risk/refund/price) to lowest (qualification/support). -->
+<section class="faq">
+  <div class="sec-eyebrow fade-up"><<REPLACE: "Frequently asked">></div>
+  <h2 class="sec-h fade-up"><<REPLACE: "FAQ">></h2>
+
+  <div class="faq-item fade-up">
+    <button class="faq-q" onclick="toggleFaq(this)"><<REPLACE: Risk/refund question>><div class="faq-icon">+</div></button>
+    <div class="faq-a"><div class="faq-photo"></div><div class="faq-ans-text"><<REPLACE: answer>></div></div>
+  </div>
+
+  <div class="faq-item fade-up">
+    <button class="faq-q" onclick="toggleFaq(this)"><<REPLACE: Cost question>><div class="faq-icon">+</div></button>
+    <div class="faq-a"><div class="faq-photo"></div><div class="faq-ans-text"><<REPLACE: answer>></div></div>
+  </div>
+
+  <div class="faq-item fade-up">
+    <button class="faq-q" onclick="toggleFaq(this)"><<REPLACE: Time-to-results question>><div class="faq-icon">+</div></button>
+    <div class="faq-a"><div class="faq-photo"></div><div class="faq-ans-text"><<REPLACE: answer>></div></div>
+  </div>
+
+  <div class="faq-item fade-up">
+    <button class="faq-q" onclick="toggleFaq(this)"><<REPLACE: Process / what's included>><div class="faq-icon">+</div></button>
+    <div class="faq-a"><div class="faq-photo"></div><div class="faq-ans-text"><<REPLACE: answer>></div></div>
+  </div>
+
+  <div class="faq-item fade-up">
+    <button class="faq-q" onclick="toggleFaq(this)"><<REPLACE: Qualification question>><div class="faq-icon">+</div></button>
+    <div class="faq-a"><div class="faq-photo"></div><div class="faq-ans-text"><<REPLACE: answer>></div></div>
+  </div>
+
+  <div class="faq-item fade-up">
+    <button class="faq-q" onclick="toggleFaq(this)"><<REPLACE: Support / access question>><div class="faq-icon">+</div></button>
+    <div class="faq-a"><div class="faq-photo"></div><div class="faq-ans-text"><<REPLACE: answer>></div></div>
+  </div>
+
+</section>
+
+<!-- ============================ FINAL CTA ============================ -->
+<section class="final-cta">
+  <div class="final-cta-inner fade-up">
+    <div class="sec-eyebrow" style="justify-content:center"><<REPLACE: "Last step">></div>
+    <h2 class="final-cta-h"><<REPLACE: "Book your">> <em><<REPLACE: italic accent verb e.g. "audit call">></em></h2>
+    <p class="final-cta-sub"><<REPLACE: low-friction reminder. "30 minutes. No commitment. You leave with a plan or we don't move forward.">></p>
+    <div class="cta-block">
+      <a href="#agenda" class="btn" data-cta data-cta-pos="final">
+        <<REPLACE: CTA verb phrase →>>
+      </a>
+      <div class="urgency">
+        <div class="urgency-dot"></div>
+        <<REPLACE: credible scarcity>>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FOOTER ============================ -->
+<footer>
+  <p>© <<REPLACE: YEAR>> <<REPLACE: Brand>> · <<REPLACE: rights line>> · <a href="#"><<REPLACE: Privacy>></a> · <a href="#"><<REPLACE: Terms>></a></p>
+</footer>
+
+<!-- ============================ STICKY MOBILE CTA ============================ -->
+<a href="#agenda" class="sticky-cta" data-cta data-cta-pos="sticky" aria-label="<<REPLACE: CTA aria label>>">
+  <<REPLACE: CTA verb phrase →>>
+</a>
+
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script defer src="main.js"></script>
+
+</body>
+</html>
